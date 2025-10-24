@@ -11,8 +11,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "send": "node send.js",
-    "receive": "node receive.js"
+    "send": "node hello-world/send.js",
+    "receive": "node hello-world/receive.js",
+    "offset-tracking-publish": "node offset-tracking/offset_tracking_send.js",
+    "offset-tracking-receive": "node offset-tracking/offset_tracking_receive.js"
   },
   "dependencies": {
     "rabbitmq-stream-js-client": "^0.6.2"
