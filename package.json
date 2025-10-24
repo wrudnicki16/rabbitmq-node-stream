@@ -1,0 +1,20 @@
+{
+  "name": "rabbitmq-node-stream",
+  "version": "1.0.0",
+  "description": "RabbitMQ node stream",
+  "repository": {
+    "type": "git",
+    "url": "rabbitmq-node-stream"
+  },
+  "license": "ISC",
+  "author": "wrudnicki16",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "send": "node send.js",
+    "receive": "node receive.js"
+  },
+  "dependencies": {
+    "rabbitmq-stream-js-client": "^0.6.2"
+  }
+}
